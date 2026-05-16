@@ -1,0 +1,4 @@
+FROM python:3.10-slim
+RUN pip install paho-mqtt
+COPY publish_metrics.py /publish_metrics.py
+CMD ["python", "/publish_metrics.py"]
